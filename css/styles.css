@@ -34,6 +34,11 @@ img {
 
 /* ---------- Design tokens ---------- */
 :root {
+  /* Tell the browser this page is light only. Without this, some
+     browsers and dark mode extensions repaint the form controls
+     and the page background with their own colours. */
+  color-scheme: light;
+
   --brown: #5c3a2e;
   --cream: #fbf6ef;
   --gold: #c9a57f;
