@@ -20,10 +20,6 @@
       </a>
       <p class="site-name">North Star Bakery</p>
 
-      <a class="basket-link" href="products.html">
-        Pre-order <span class="basket-count" data-basket-count>0</span>
-      </a>
-
       <nav class="main-nav" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -48,57 +44,37 @@
       <a href="tel:+15550142210">(555) 014-2210</a>.
     </p>
 
-    <!-- Filled by main.js when the basket is not empty. -->
-    <section class="section" id="preorder-summary" hidden>
-      <h2>Your pre-order</h2>
-      <ul class="summary-list" id="summary-list"></ul>
-      <p class="summary-total">
-        Estimated total: <strong id="summary-total">$0.00</strong>
-      </p>
-      <p class="summary-note">
-        This is an estimate. You can change quantities on the
-        <a href="products.html">products page</a>.
-      </p>
-    </section>
-
     <section class="section">
       <h2>Send us a message</h2>
 
-      <p class="remember-note" id="remembered-note" hidden>
-        We saved your details from your last visit. Change anything you need.
-      </p>
-
-      <form class="order-form" id="order-form" action="#" method="post" novalidate>
+      <form class="order-form" action="#" method="post">
         <fieldset class="form-group">
           <legend>Your details</legend>
 
           <p>
             <label for="name">Full name</label>
             <input type="text" id="name" name="name" required minlength="2"
-                   autocomplete="name" aria-describedby="name-error">
-            <span class="field-error" id="name-error" hidden></span>
+                   autocomplete="name">
           </p>
 
           <p>
             <label for="email">Email address</label>
             <input type="email" id="email" name="email" required
                    autocomplete="email"
-                   aria-describedby="email-help email-error">
+                   aria-describedby="email-help">
             <small id="email-help">We reply to this address, so please check it for typos.</small>
-            <span class="field-error" id="email-error" hidden></span>
           </p>
 
           <p>
             <label for="phone">Phone number (optional)</label>
             <input type="tel" id="phone" name="phone" pattern="[0-9+()\s-]{7,20}"
                    autocomplete="tel"
-                   aria-describedby="phone-help phone-error">
+                   aria-describedby="phone-help">
             <small id="phone-help">Use digits, spaces, brackets, or a dash. Example: (555) 014-2210.</small>
-            <span class="field-error" id="phone-error" hidden></span>
           </p>
         </fieldset>
 
-        <fieldset class="form-group" aria-describedby="request-type-error">
+        <fieldset class="form-group">
           <legend>What do you need?</legend>
 
           <p>
@@ -116,14 +92,11 @@
             <label for="request-large">Large order or event</label>
           </p>
 
-          <span class="field-error" id="request-type-error" hidden></span>
-
           <p>
             <label for="pickup-date">Pickup date</label>
             <input type="date" id="pickup-date" name="pickup-date"
-                   aria-describedby="date-help pickup-date-error">
+                   aria-describedby="date-help">
             <small id="date-help">Pre-orders need two days notice. Cakes need two days as well, and large events need one week.</small>
-            <span class="field-error" id="pickup-date-error" hidden></span>
           </p>
         </fieldset>
 
@@ -134,9 +107,8 @@
             <label for="items">Items and quantities</label>
             <textarea id="items" name="items" rows="5" cols="40" required
                       minlength="10"
-                      aria-describedby="items-help items-error"></textarea>
+                      aria-describedby="items-help"></textarea>
             <small id="items-help">Example: two country sourdough loaves and one box of brown butter cookies.</small>
-            <span class="field-error" id="items-error" hidden></span>
           </p>
 
           <p>
@@ -151,8 +123,6 @@
         <p>
           <button type="submit">Send message</button>
         </p>
-
-        <p class="form-success" id="order-success" role="status" tabindex="-1" hidden></p>
       </form>
     </section>
 
@@ -219,6 +189,5 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
 </body>
 </html>

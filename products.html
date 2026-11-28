@@ -20,10 +20,6 @@
       </a>
       <p class="site-name">North Star Bakery</p>
 
-      <a class="basket-link" href="products.html">
-        Pre-order <span class="basket-count" data-basket-count>0</span>
-      </a>
-
       <nav class="main-nav" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -44,14 +40,9 @@
       because the size of a loaf or a cake changes the price.
     </p>
     <p>
-      We do not sell online. You can buy at the counter, or add items to a
-      pre-order and send it from the <a href="contact.html">contact page</a>.
+      We do not sell online. You can buy at the counter, or send a pre-order
+      through the <a href="contact.html">contact page</a>.
     </p>
-
-    <section class="basket-bar" aria-label="Your pre-order">
-      <p><span data-basket-count>0</span> items in your pre-order</p>
-      <button type="button" id="open-basket">Review pre-order</button>
-    </section>
 
     <figure class="figure">
       <img src="assets/images/bakery-signature-loaf.png"
@@ -83,47 +74,27 @@
           <tr>
             <th scope="row">Country sourdough</th>
             <td>Our signature loaf. Dark crust, open crumb, a little sour.</td>
-            <td>
-              <span class="price-amount">$7 to $9</span>
-              <button class="add-item" type="button" data-add="country-sourdough"
-                      aria-label="Add country sourdough to your pre-order">Add</button>
-            </td>
+            <td>$7 to $9</td>
           </tr>
           <tr>
             <th scope="row">Whole wheat sandwich loaf</th>
             <td>Soft slices, cut for sandwiches. Good for school lunches.</td>
-            <td>
-              <span class="price-amount">$5 to $7</span>
-              <button class="add-item" type="button" data-add="whole-wheat"
-                      aria-label="Add whole wheat sandwich loaf to your pre-order">Add</button>
-            </td>
+            <td>$5 to $7</td>
           </tr>
           <tr>
             <th scope="row">Rye with caraway</th>
             <td>Dense and a little sweet. Very good with cheese.</td>
-            <td>
-              <span class="price-amount">$7 to $9</span>
-              <button class="add-item" type="button" data-add="rye-caraway"
-                      aria-label="Add rye with caraway to your pre-order">Add</button>
-            </td>
+            <td>$7 to $9</td>
           </tr>
           <tr>
             <th scope="row">Baguette</th>
             <td>Thin crust, light inside. Baked twice a day.</td>
-            <td>
-              <span class="price-amount">$3.50</span>
-              <button class="add-item" type="button" data-add="baguette"
-                      aria-label="Add a baguette to your pre-order">Add</button>
-            </td>
+            <td>$3.50</td>
           </tr>
           <tr>
             <th scope="row">Dinner rolls</th>
             <td>Sold by the half dozen. Warm them for five minutes at home.</td>
-            <td>
-              <span class="price-amount">$5 to $6</span>
-              <button class="add-item" type="button" data-add="dinner-rolls"
-                      aria-label="Add dinner rolls to your pre-order">Add</button>
-            </td>
+            <td>$5 to $6</td>
           </tr>
         </tbody>
       </table>
@@ -149,47 +120,27 @@
           <tr>
             <th scope="row">Butter croissant</th>
             <td>Laminated over two days. Plain, or with almond filling.</td>
-            <td>
-              <span class="price-amount">$3.75 to $4.50</span>
-              <button class="add-item" type="button" data-add="butter-croissant"
-                      aria-label="Add a butter croissant to your pre-order">Add</button>
-            </td>
+            <td>$3.75 to $4.50</td>
           </tr>
           <tr>
             <th scope="row">Cinnamon roll</th>
             <td>Soft, sticky, and finished with cream cheese icing.</td>
-            <td>
-              <span class="price-amount">$4.25</span>
-              <button class="add-item" type="button" data-add="cinnamon-roll"
-                      aria-label="Add a cinnamon roll to your pre-order">Add</button>
-            </td>
+            <td>$4.25</td>
           </tr>
           <tr>
             <th scope="row">Morning bun</th>
             <td>Orange sugar on the outside, soft in the middle.</td>
-            <td>
-              <span class="price-amount">$4.00</span>
-              <button class="add-item" type="button" data-add="morning-bun"
-                      aria-label="Add a morning bun to your pre-order">Add</button>
-            </td>
+            <td>$4.00</td>
           </tr>
           <tr>
             <th scope="row">Seasonal danish</th>
             <td>Changes every month. Ask what is in it today.</td>
-            <td>
-              <span class="price-amount">$4.50</span>
-              <button class="add-item" type="button" data-add="seasonal-danish"
-                      aria-label="Add a seasonal danish to your pre-order">Add</button>
-            </td>
+            <td>$4.50</td>
           </tr>
           <tr>
             <th scope="row">Brown butter cookie box</th>
             <td>Six cookies in a paper band box. This month's featured item.</td>
-            <td>
-              <span class="price-amount">$12.00</span>
-              <button class="add-item" type="button" data-add="cookie-box"
-                      aria-label="Add a brown butter cookie box to your pre-order">Add</button>
-            </td>
+            <td>$12.00</td>
           </tr>
         </tbody>
       </table>
@@ -215,37 +166,22 @@
           <tr>
             <th scope="row">Six inch round</th>
             <td>Serves about six people. Vanilla, chocolate, or lemon.</td>
-            <td>
-              <span class="price-amount">$28 to $34</span>
-              <button class="add-item" type="button" data-add="six-inch-cake"
-                      aria-label="Add a six inch cake to your pre-order">Add</button>
-            </td>
+            <td>$28 to $34</td>
           </tr>
           <tr>
             <th scope="row">Eight inch round</th>
             <td>Serves about twelve people. Same flavors.</td>
-            <td>
-              <span class="price-amount">$38 to $46</span>
-              <button class="add-item" type="button" data-add="eight-inch-cake"
-                      aria-label="Add an eight inch cake to your pre-order">Add</button>
-            </td>
+            <td>$38 to $46</td>
           </tr>
           <tr>
             <th scope="row">Sheet cake</th>
             <td>For offices and school events. Half sheet or full sheet.</td>
-            <td>
-              <span class="price-amount">$55 to $90</span>
-              <button class="add-item" type="button" data-add="sheet-cake"
-                      aria-label="Add a half sheet cake to your pre-order">Add</button>
-            </td>
+            <td>$55 to $90</td>
           </tr>
           <tr>
             <th scope="row">Custom cake</th>
             <td>Tell us the occasion and we will give you a price.</td>
-            <td>
-              <span class="price-amount">From $55</span>
-              <span class="price-note">Quoted by message</span>
-            </td>
+            <td>From $55</td>
           </tr>
         </tbody>
       </table>
@@ -293,27 +229,5 @@
     </div>
   </footer>
 
-  <!-- ================= PRE-ORDER BASKET ================= -->
-  <dialog class="basket" id="basket-dialog" aria-labelledby="basket-title">
-    <h2 id="basket-title">Your pre-order</h2>
-
-    <div id="basket-items"></div>
-
-    <p class="basket-total">
-      Estimated total: <strong id="basket-total">$0.00</strong>
-    </p>
-    <p class="basket-note">
-      This is an estimate based on the smallest size. We confirm the final
-      price when you pick up.
-    </p>
-
-    <div class="basket-actions">
-      <button type="button" id="clear-basket">Clear</button>
-      <a class="button-link" href="contact.html">Continue to the form</a>
-      <button type="button" id="close-basket">Close</button>
-    </div>
-  </dialog>
-
-  <script src="js/main.js"></script>
 </body>
 </html>
