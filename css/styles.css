@@ -130,6 +130,13 @@ address {
   border-radius: 4px;
 }
 
+/* The default selection colour is bright blue. Gold keeps it
+   inside the palette and still reads clearly. */
+::selection {
+  background: var(--gold);
+  color: var(--charcoal);
+}
+
 .skip-link {
   position: absolute;
   left: 0.75rem;
@@ -258,6 +265,10 @@ figcaption {
 .audio {
   width: 100%;
   margin: 0.5rem 0 0.25rem;
+  /* The audio player is drawn by the browser in a cool grey.
+     Multiply blends that panel into the cream page, the same
+     trick the logo uses, so it reads as part of the design. */
+  mix-blend-mode: multiply;
 }
 
 /* ---------- Tables ----------
@@ -409,10 +420,35 @@ textarea {
   font: inherit;
 }
 
+/* The browser draws radio buttons with a grey ring and a white
+   centre, which breaks the four colour palette. Replacing the
+   native look keeps them inside the palette. */
 input[type="radio"] {
-  width: auto;
-  margin-right: 0.5rem;
-  accent-color: var(--brown);
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: 0 0.55rem 0 0;
+  padding: 0;
+  border: 2px solid var(--brown);
+  border-radius: 50%;
+  background-color: var(--cream);
+  background-image: none;
+  vertical-align: -0.12rem;
+  cursor: pointer;
+}
+
+input[type="radio"]:checked {
+  background-image: radial-gradient(
+    circle,
+    var(--brown) 0 0.33rem,
+    transparent 0.34rem
+  );
+}
+
+input[type="radio"]:focus-visible {
+  outline: 3px solid rgba(92, 58, 46, 0.45);
+  outline-offset: 2px;
 }
 
 input[type="radio"] + label {
