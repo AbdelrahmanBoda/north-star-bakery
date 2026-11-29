@@ -19,7 +19,30 @@ Introduction to Web Development at Sophia Learning.
 - Mobile first layout with Flexbox
 - Two media queries, at 700px and 1000px
 - Four colors and two font families
-- No JavaScript yet. That comes in the next touchstone.
+- `js/main.js` for the pre-order basket, form validation, and saved details
+
+## Interactive feature
+
+The products page has an **Add** button beside every price. The basket keeps
+a running count in the header, opens a dialog with quantity controls and a
+line price, and carries the list to the contact page, where the order is
+written into the message field. Prices are estimates based on the smallest
+size, because the printed menu lists ranges.
+
+## Validation
+
+The contact form checks the name, email, phone, request type, pickup date,
+and order text. The pickup date needs two days notice. Each error appears
+under its own field, the first invalid field takes focus, and everything the
+customer typed stays in place.
+
+## Storage
+
+- `northstar_basket_v1` keeps an array of `{ id, quantity }` entries.
+- `northstar_customer_v1` keeps the name, email, and phone after a submit.
+
+Both use `localStorage`, so a reload or a return visit keeps the basket and
+fills the contact form again.
 
 ## Run it locally
 
